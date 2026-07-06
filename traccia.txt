@@ -1,0 +1,25 @@
+Progetto #3 — Creare una Dashboard Avanzata di
+Visualizzazione
+Traccia:
+Realizzare una dashboard interattiva per analizzare i dati di vendita e redditività di
+un negozio online, usando Python (Pandas + Plotly Dash / Streamlit / Matplotlib /
+Seaborn).
+Struttura del dataset:
+• Order Date → Data dell’ordine
+• Ship Date → Data di spedizione
+• Category → Categoria prodotto (es. Furniture, O'ice Supplies, Technology)
+• Sub-Category → Sottocategoria prodotto
+• Sales → Vendite (€)
+• Profit → Utile (€)
+• Region → Area geografica
+• State → Stato/Regione
+• Quantity → Quantità venduta
+Consegna
+Parte 1 – Pulizia dati
+1. Convertire le colonne data (Order Date, Ship Date) in formato datetime.
+2. Controllare valori nulli e duplicati.
+3. Creare una nuova colonna Year dall’Order Date.
+Parte 2 – Analisi Esplorativa (EDA)
+4. Totale vendite e profitti per anno.
+5. Top 5 sottocategorie più vendute.
+6. Mappa interattiva delle vendite
